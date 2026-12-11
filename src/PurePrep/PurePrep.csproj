@@ -133,6 +133,10 @@
 	<!-- Android-only native bindings. -->
 	<ItemGroup Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'android'">
 		<PackageReference Include="Xamarin.Android.Google.BillingClient" Version="8.3.0.2" />
+		<!-- Google Play in-app review (Services/ReviewPrompter.cs), the same binding as Coo. -->
+		<PackageReference Include="Xamarin.Google.Android.Play.Review" Version="2.0.2.10" />
+		<!-- The Play libraries bring Fragment 1.9.0, which absorbed fragment-ktx: the Ktx package must match or R8 finds its classes twice (as in Coo). -->
+		<PackageReference Include="Xamarin.AndroidX.Fragment.Ktx" Version="1.9.0" />
 	</ItemGroup>
 
 	<ItemGroup>

@@ -132,6 +132,10 @@ public partial class FocusPage : ContentPage
             await _library.UpdateRecipeAsync((_library.FindById(_originalRecipe.Id) ?? _originalRecipe).MarkCooked(DateTimeOffset.UtcNow));
 
         await Navigation.PopAsync();
+
+        // A recipe cooked to the end is PurePrep's moment of value: Play's review may follow, back on the recipe.
+        if (markCooked)
+            await Services.ReviewPrompter.CookFinishedAsync();
     }
 
     private async void OnBackTapped(object? sender, EventArgs e) => await Navigation.PopAsync();
