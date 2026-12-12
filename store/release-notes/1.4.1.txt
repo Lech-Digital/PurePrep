@@ -1,0 +1,39 @@
+<en-GB>
+What's new in 1.4.1
+• Small improvements and fixes for a smoother cooking experience.
+</en-GB>
+
+<en-US>
+What's new in 1.4.1
+• Small improvements and fixes for a smoother cooking experience.
+</en-US>
+
+<de-DE>
+Neu in 1.4.1
+• Kleine Verbesserungen und Fehlerbehebungen für ein noch angenehmeres Kocherlebnis.
+</de-DE>
+
+<es-ES>
+Novedades de la 1.4.1
+• Pequeñas mejoras y correcciones para cocinar con más fluidez.
+</es-ES>
+
+<fr-FR>
+Nouveautés de la 1.4.1
+• Petites améliorations et corrections pour cuisiner encore plus sereinement.
+</fr-FR>
+
+<it-IT>
+Novità della 1.4.1
+• Piccoli miglioramenti e correzioni per cucinare in modo ancora più fluido.
+</it-IT>
+
+<nl-NL>
+Nieuw in 1.4.1
+• Kleine verbeteringen en reparaties, zodat koken nog soepeler gaat.
+</nl-NL>
+
+<pl-PL>
+Nowości w 1.4.1
+• Drobne ulepszenia i poprawki, dzięki którym gotowanie jest jeszcze wygodniejsze.
+</pl-PL>
